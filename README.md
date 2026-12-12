@@ -2,7 +2,7 @@
 
 <img src="https://i.postimg.cc/QNc4TNJ7/logo-release.png" alt="KConnect Logo" width="128" />
 
-# KConnect
+# KubeConnect
 
 **Low-latency screen mirroring, extended display support, wireless and wired device control, and edge-crossing mouse movement across PC and Android.**
 
